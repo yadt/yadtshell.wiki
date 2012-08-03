@@ -16,3 +16,27 @@ Possible schemes in component URIs are: artefact, host, and service.
 ```
 {artefact|host|service}://<hostname>[/<name>[/<version>]]
 ```
+
+## Brace Expansion
+
+Component URIs allow brace expansion to declare a set of components.
+
+```
+artefact://{hostname01|hostname02}/webapp
+```
+
+## Range Expression
+
+Component URIs allow range expressions to declare a set of components.
+
+```
+host://hostname0[1..3]
+```
+
+## Wildcards
+
+Component URIs allow wildcards to match component names and declare a set of components.
+
+```
+service://host/*
+```
