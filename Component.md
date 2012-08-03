@@ -1,5 +1,3 @@
-## Component
-
 In YADT components are:
 * artefacts
 * hosts
