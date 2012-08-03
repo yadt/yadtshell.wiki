@@ -11,5 +11,7 @@ hosts:
   - hostname1.spam.eggs
   - hostname2.spam.eggs
 ```
-
 This file defines the target *spameggs* as a set of the hosts hostname1.spam.eggs and hostname2.spam.eggs
+
+### Name
+Please do not use any white space characters within the name.
