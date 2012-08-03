@@ -1,1 +1,1 @@
-Welcome to the yadtshell wiki!
+[Components](https://github.com/yadt/yadtshell/wiki/Component)
