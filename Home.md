@@ -5,3 +5,5 @@
 [How to execute YADT commands.](https://github.com/yadt/yadtshell/wiki/Executing-YADT-commands)
 
 [How to retrieve status information from your target.](https://github.com/yadt/yadtshell/wiki/Status-Information)
+
+[How to update artefacts](https://github.com/yadt/yadtshell/wiki/Artefacts)
