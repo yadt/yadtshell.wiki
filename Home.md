@@ -9,3 +9,5 @@
 [How to update artefacts?](https://github.com/yadt/yadtshell/wiki/Artefacts)
 
 [How to ignore/unginore or start/stop services?](https://github.com/yadt/yadtshell/wiki/Services)
+
+[How to lock/unlock a host?](https://github.com/yadt/yadtshell/wiki/Locking-Hosts)
