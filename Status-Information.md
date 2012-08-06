@@ -10,8 +10,9 @@ info
 To display low-level data of components (in yaml format) use
 ```bash
 dump [uri-query0 [uri-query1 ...]]
+```
 
 Example: *dump info of all servies.
-```
+```bash
 dump service://*
 ```
