@@ -1,6 +1,7 @@
 If a service is currently out of order you can ignore the state of a service (e.g. assume all operations on that service are successful):
 ```bash
 ignore -m "motivation why you need to ignore this service (your name)" <service_uri> [<service_uri> ...]
+```
 
 Example: *ignore all nagios checks, since the nagios server is down.*
 ```bash
