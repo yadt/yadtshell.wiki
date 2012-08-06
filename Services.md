@@ -11,6 +11,8 @@ ignore -m "nagios server is down (michael)" service://*/nagios
 To unignore services use:
 ```bash
 unignore <service_rui> [<service_uri> ...]
+```
+
 To start a service, regarding its dependencies, use:
 ```bash
 start <service_uri> [<service_uri> ...]
