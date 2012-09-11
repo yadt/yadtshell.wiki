@@ -1,5 +1,5 @@
 To install updates (if there are any) and stop/start the defined service use:
-``bash
+```bash
 update
 ```
 
