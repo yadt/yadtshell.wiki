@@ -11,3 +11,5 @@
 [How to ignore/unginore or start/stop services?](https://github.com/yadt/yadtshell/wiki/Services)
 
 [How to lock/unlock a host?](https://github.com/yadt/yadtshell/wiki/Locking-Hosts)
+
+[How to 'parallel' actions?](https://github.com/yadt/yadtshell/wiki/How-to-%27parallel%27-actions%3F)
