@@ -1,7 +1,14 @@
 # or: "Hello World" in YADT
 
+## tl;dr
+* download all files from [yadtclient](https://github.com/yadt/yadtclient/downloads), place them in `yadtclient`
+* in `yadtclient`, call `./setup.sh`, answer `yes`
+* download all files from [yadtshell](https://github.com/yadt/yadtshell/downloads), place them in `yadtshell`
+* in `yadtshell`, call `./setup.sh`, answer `yes`
+* in `yadtshell`, call `./helloworld.sh`
+
 ## Goal
-I want to have a minimal setup of YADT, on a single host and with just some dummy services to play with.
+We want to have a minimal setup of YADT, on a single host and with just some dummy services to play with.
 (Of course this setup is kind of academic; 
    normal YADT setups consists of a dedicated yadtshell host and severall [target](https://github.com/yadt/yadtshell/wiki/Target) hosts.)
 
@@ -22,10 +29,11 @@ and type `yes` when appropriate.
 ## "Hello World"
 Within the yadtshell folder, run `./helloworld.sh`. 
 This script will
+
 1. create a simple target definition file in a new subfolder adequately named "helloworld",
 2. define the local host as member of the new target (using its [fqdn](http://en.wikipedia.org/wiki/Fully_qualified_domain_name)), 
 3. try to fetch the current status of the target via `yadtshell status` (for more information, see
-https://github.com/yadt/yadtshell/wiki/Status-Information and the other wiki pages).
+https://github.com/yadt/yadtshell/wiki/Status-Information and the other [docs](https://github.com/yadt/yadtshell/wiki)).
 
 ## Next Steps
 Within the yadtshell folder, run `./nextsteps.sh`.
