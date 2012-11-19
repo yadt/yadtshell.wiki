@@ -1,0 +1,36 @@
+# or: "Hello World" in YADT
+
+## Goal
+I want to have a minimal setup of YADT, on a single host and with just some dummy services to play with.
+(Of course this setup is kind of academic; 
+   normal YADT setups consists of a dedicated yadtshell host and severall [target](https://github.com/yadt/yadtshell/wiki/Target) hosts.)
+
+## Prerequisites
+* python >= 2.6.
+* yum, rpm and a user with sufficient rights to install/remove packages via `sudo yum`.
+* All hosts to be controlled are accessible passwordless via ssh.
+
+## Installation
+
+Download all [yadtshell](https://github.com/yadt/yadtshell/downloads) and 
+[yadtclient](https://github.com/yadt/yadtclient/downloads) files and
+store them in separate folders. 
+Then call `./setup.sh` in each of these folders.
+The `yum` installation run will then ask you how to proceed: review the actions yum will take
+and type `yes` when appropriate.
+ 
+## "Hello World"
+Within the yadtshell folder, run `./helloworld.sh`. 
+This script will
+1. create a simple target definition file in a new subfolder adequately named "helloworld",
+2. define the local host as member of the new target (using its [fqdn](http://en.wikipedia.org/wiki/Fully_qualified_domain_name)), 
+3. try to fetch the current status of the target via `yadtshell status` (for more information, see
+https://github.com/yadt/yadtshell/wiki/Status-Information and the other wiki pages).
+
+## Next Steps
+Within the yadtshell folder, run `./nextsteps.sh`.
+This script will show how to stop and start all services in the helloworld target.
+For more commands, see the [wiki](https://github.com/yadt/yadtshell/wiki).
+
+## Deinstallation
+To remove all yadt related rpms, run `./cleanup.sh` in both the yadtclient and yadtshell folder.
