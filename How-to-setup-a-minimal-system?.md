@@ -22,7 +22,10 @@ We want to have a minimal setup of YADT, on a single host and with just some dum
 
 Download all [yadtshell](https://github.com/yadt/yadtshell/downloads) and 
 [yadtclient](https://github.com/yadt/yadtclient/downloads) files and
-store them in separate folders:
+store them in separate folders.
+
+###Yadtclient
+
 ```bash
 mkdir yadtclient
 cd yadtclient
@@ -30,11 +33,30 @@ wget https://github.com/downloads/yadt/yadtclient/cleanup.sh
 wget https://github.com/downloads/yadt/yadtclient/setup.sh
 wget https://github.com/downloads/yadt/yadtclient/yadt-mock-services-simple-1.5-1.noarch.rpm
 wget https://github.com/downloads/yadt/yadtclient/yadt-client-1.45-0.noarch.rpm
+#set the permissions
+chmod 744 *.sh
 ```
 Then call `./setup.sh` in each of these folders.
 The `yum` installation run will then ask you how to proceed: review the actions yum will take
 and type `yes` when appropriate.
  
+### Yadtshell
+
+```bash
+mkdir yadtshell
+cd yadtshell
+wget https://github.com/downloads/yadt/yadtshell/cleanup.sh
+wget https://github.com/downloads/yadt/yadtshell/nextsteps.sh
+wget https://github.com/downloads/yadt/yadtshell/helloworld.sh
+wget https://github.com/downloads/yadt/yadtshell/setup.sh
+wget https://github.com/downloads/yadt/yadtshell/hostexpand-1.0_RELEASE-1.noarch.rpm
+wget https://github.com/downloads/yadt/yadtshell/python-twisted-12.0.0-4.el6.is24.noarch.rpm
+wget https://github.com/downloads/yadt/yadtshell/yadtshell-config-minimal-1.0-0.noarch.rpm
+wget https://github.com/downloads/yadt/yadtshell/yadtshell-1.3.12_33-0.el6.noarch.rpm
+#set the permissions
+chmod 744 *.sh
+```
+
 ## "Hello World"
 Within the yadtshell folder, run `./helloworld.sh`. 
 This script will
