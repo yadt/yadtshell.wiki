@@ -1,8 +1,5 @@
 # or: "Hello World" in YADT
 
-## conceptional overview
-![concept yadtshell and yadtclient](https://github.com/downloads/yadt/yadtshell/yadt_shell_to_client.png)
-
 ## In a Nutshell
 * download all files from [yadtclient](https://github.com/yadt/yadtclient/downloads), place them into a folder on your system e.g called `yadtclient`.
 
@@ -12,6 +9,9 @@
 * in `yadtshell`, call `./helloworld.sh`
 
 ## Goal
+
+![concept yadtshell and yadtclient](https://github.com/downloads/yadt/yadtshell/yadt_shell_to_client.png)
+
 We want to have a minimal setup of YADT, on a single host and with just some dummy services to play with.
 (Of course this setup is kind of academic; 
    normal YADT setups consists of a dedicated yadtshell host and severall [target](https://github.com/yadt/yadtshell/wiki/Target) hosts.)
