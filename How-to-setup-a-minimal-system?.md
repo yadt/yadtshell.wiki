@@ -84,6 +84,10 @@ This script will
 3. try to fetch the current status of the target via `yadtshell status` (for more information, see
 https://github.com/yadt/yadtshell/wiki/Status-Information and the other [docs](https://github.com/yadt/yadtshell/wiki)).
 
+![yadtshell status](https://github.com/downloads/yadt/yadtshell/yadtshell_status.png)
+
+check out the [yadt cheat sheet](https://github.com/yadt/cheatsheet/downloads)
+
 ## Next Steps
 Within the yadtshell folder, run `./nextsteps.sh`.
 This script will show how to stop and start all services in the helloworld target.
