@@ -10,7 +10,7 @@
 
 ## Goal
 
-![concept yadtshell and yadtclient](https://github.com/downloads/yadt/yadtshell/yadt_shell_to_client.png)
+![concept yadtshell and yadtclient](https://github.com/downloads/yadt/yadtshell/yadtshell_to_yadtclient.png)
 
 We want to have a minimal setup of YADT, on a single host and with just some dummy services to play with.
 (Of course this setup is kind of academic; 
