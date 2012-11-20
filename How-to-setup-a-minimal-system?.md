@@ -36,9 +36,7 @@ wget https://github.com/downloads/yadt/yadtclient/yadt-client-1.45-0.noarch.rpm
 #set the permissions
 chmod 744 *.sh
 ```
-Then call `./setup.sh` in each of these folders.
-The `yum` installation run will then ask you how to proceed: review the actions yum will take
-and type `yes` when appropriate.
+
  
 ### Yadtshell
 
@@ -56,6 +54,12 @@ wget https://github.com/downloads/yadt/yadtshell/yadtshell-1.3.12_33-0.el6.noarc
 #set the permissions
 chmod 744 *.sh
 ```
+
+### Execute setup scripts
+
+Then call `./setup.sh` in each of these folders.
+The `yum` installation run will then ask you how to proceed: review the actions yum will take
+and type `yes` when appropriate.
 
 ## "Hello World"
 Within the yadtshell folder, run `./helloworld.sh`. 
