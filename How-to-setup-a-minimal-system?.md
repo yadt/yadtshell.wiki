@@ -1,7 +1,16 @@
 # or: "Hello World" in YADT
 
 ## tl;dr
-* download all files from [yadtclient](https://github.com/yadt/yadtclient/downloads), place them in `yadtclient`
+* download all files from [yadtclient](https://github.com/yadt/yadtclient/downloads), place them into a folder on your system e.g called `yadtclient`:
+```bash
+mkdir yadtclient
+cd yadtclient
+wget https://github.com/downloads/yadt/yadtclient/cleanup.sh 
+wget https://github.com/downloads/yadt/yadtclient/setup.sh
+wget https://github.com/downloads/yadt/yadtclient/yadt-mock-services-simple-1.5-1.noarch.rpm
+wget https://github.com/downloads/yadt/yadtclient/yadt-client-1.45-0.noarch.rpm
+```
+
 * in `yadtclient`, call `./setup.sh`, answer `yes`
 * download all files from [yadtshell](https://github.com/yadt/yadtshell/downloads), place them in `yadtshell`
 * in `yadtshell`, call `./setup.sh`, answer `yes`
