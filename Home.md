@@ -1,3 +1,5 @@
+[How to setup a minimal system?](https://github.com/yadt/yadtshell/wiki/How-to-setup-a-minimal-system%3F)
+
 [What are YADT components?](https://github.com/yadt/yadtshell/wiki/Component)
 
 [What is a YADT target?](https://github.com/yadt/yadtshell/wiki/Target)
