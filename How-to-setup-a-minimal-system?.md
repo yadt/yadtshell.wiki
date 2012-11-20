@@ -62,7 +62,7 @@ The `yum` installation run will then ask you how to proceed: review the actions 
 and type `yes` when appropriate.
 
 ## "Hello World"
-Within the yadtshell folder, run `./helloworld.sh`. 
+Within the `yadtshell` folder, run `./helloworld.sh`.
 This script will
 
 1. create a simple target definition file in a new subfolder adequately named "helloworld",
