@@ -24,6 +24,13 @@ Download all [yadtshell](https://github.com/yadt/yadtshell/downloads) and
 [yadtclient](https://github.com/yadt/yadtclient/downloads) files and
 store them in separate folders.
 
+```bash
+# keep the .ssh path but set the passphrase as you like
+ssh-keygen
+# copy the id_rsa.pub key to the authorized_key file in your .ssh folder (home directory)
+cat .ssh/id_rsa.pub >> .ssh/authorized_key
+```
+
 ###Yadtclient
 
 ```bash
@@ -60,6 +67,11 @@ chmod 744 *.sh
 Then call `./setup.sh` in each of these folders.
 The `yum` installation run will then ask you how to proceed: review the actions yum will take
 and type `yes` when appropriate.
+
+```bash
+sudo mkdir /var/log/yadtshell
+sudo chmod 777 /var/log/yadtshell
+```
 
 ## "Hello World"
 Within the `yadtshell` folder, run `./helloworld.sh`.
