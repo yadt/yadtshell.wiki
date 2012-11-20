@@ -1,9 +1,9 @@
 # or: "Hello World" in YADT
 
-## in a nutshell
-
+## conceptional overview
 ![concept yadtshell and yadtclient](https://github.com/downloads/yadt/yadtshell/yadt_shell_to_client.png)
 
+## In a Nutshell
 * download all files from [yadtclient](https://github.com/yadt/yadtclient/downloads), place them into a folder on your system e.g called `yadtclient`.
 
 * in `yadtclient`, call `./setup.sh`, answer `yes`
@@ -46,7 +46,6 @@ wget https://github.com/downloads/yadt/yadtclient/yadt-client-1.45-0.noarch.rpm
 chmod 744 *.sh
 ```
 
- 
 ### Yadtshell
 
 ```bash
