@@ -1,15 +1,7 @@
 # or: "Hello World" in YADT
 
-## tl;dr
-* download all files from [yadtclient](https://github.com/yadt/yadtclient/downloads), place them into a folder on your system e.g called `yadtclient`:
-```bash
-mkdir yadtclient
-cd yadtclient
-wget https://github.com/downloads/yadt/yadtclient/cleanup.sh 
-wget https://github.com/downloads/yadt/yadtclient/setup.sh
-wget https://github.com/downloads/yadt/yadtclient/yadt-mock-services-simple-1.5-1.noarch.rpm
-wget https://github.com/downloads/yadt/yadtclient/yadt-client-1.45-0.noarch.rpm
-```
+## in a nutshell
+* download all files from [yadtclient](https://github.com/yadt/yadtclient/downloads), place them into a folder on your system e.g called `yadtclient`.
 
 * in `yadtclient`, call `./setup.sh`, answer `yes`
 * download all files from [yadtshell](https://github.com/yadt/yadtshell/downloads), place them in `yadtshell`
@@ -30,7 +22,15 @@ We want to have a minimal setup of YADT, on a single host and with just some dum
 
 Download all [yadtshell](https://github.com/yadt/yadtshell/downloads) and 
 [yadtclient](https://github.com/yadt/yadtclient/downloads) files and
-store them in separate folders. 
+store them in separate folders:
+```bash
+mkdir yadtclient
+cd yadtclient
+wget https://github.com/downloads/yadt/yadtclient/cleanup.sh 
+wget https://github.com/downloads/yadt/yadtclient/setup.sh
+wget https://github.com/downloads/yadt/yadtclient/yadt-mock-services-simple-1.5-1.noarch.rpm
+wget https://github.com/downloads/yadt/yadtclient/yadt-client-1.45-0.noarch.rpm
+```
 Then call `./setup.sh` in each of these folders.
 The `yum` installation run will then ask you how to proceed: review the actions yum will take
 and type `yes` when appropriate.
