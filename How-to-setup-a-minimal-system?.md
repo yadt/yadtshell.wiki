@@ -23,17 +23,17 @@ We want to have a minimal setup of YADT, on a single host and with just some dum
 
 ## Installation
 
+### Password-less ssh on local machine
 ```bash
 # keep the .ssh path but set the passphrase as you like
 ssh-keygen
 # copy the id_rsa.pub key to the authorized_key file in your .ssh folder (home directory)
 cat .ssh/id_rsa.pub >> .ssh/authorized_key
 ```
-Download all [yadtshell](https://github.com/yadt/yadtshell/downloads) and 
-[yadtclient](https://github.com/yadt/yadtclient/downloads) files and
-store them in separate folders.
 
-###Yadtclient
+### Install Yadtclient
+Download all [yadtclient](https://github.com/yadt/yadtclient/downloads) files and
+store them in a separate folders.
 
 ```bash
 mkdir yadtclient
@@ -46,7 +46,9 @@ wget https://github.com/downloads/yadt/yadtclient/yadt-client-1.45-0.noarch.rpm
 chmod 744 *.sh
 ```
 
-### Yadtshell
+### Install Yadtshell
+Download all [yadtshell](https://github.com/yadt/yadtshell/downloads) files and
+store them in a separate folder.
 
 ```bash
 mkdir yadtshell
