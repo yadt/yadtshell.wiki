@@ -1,4 +1,4 @@
-[How to setup a minimal system?](https://github.com/yadt/yadtshell/wiki/How-to-setup-a-minimal-system%3F)
+[How to setup a minimal system?](https://github.com/yadt/getting-started)
 
 [What are YADT components?](https://github.com/yadt/yadtshell/wiki/Component)
 
