@@ -20,6 +20,7 @@ We want to have a minimal setup of YADT, on a single host and with just some dum
 * python >= 2.6.
 * yum, rpm and a user with sufficient rights to install/remove packages via `sudo yum`.
 * All hosts to be controlled are accessible passwordless via ssh.
+* EPEL has to be installed
 
 ## Installation
 
