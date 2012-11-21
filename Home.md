@@ -1,5 +1,4 @@
 ### [Getting started ...](https://github.com/yadt/getting-started)
-If you want to try YADT in a vm, please visit [Getting started ...](https://github.com/yadt/getting-started)
 
 ## Wiki pages
 What are [YADT components](https://github.com/yadt/yadtshell/wiki/Component)?
