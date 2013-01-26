@@ -1,4 +1,4 @@
-### [Getting started ...](https://github.com/yadt/getting-started)
+### [Try it yourself ...](https://github.com/yadt/try-it-yourself)
 
 ## Wiki pages
 What are [YADT components](https://github.com/yadt/yadtshell/wiki/Component)?
@@ -11,7 +11,7 @@ How to [retrieve status information from your target](https://github.com/yadt/ya
 
 How to [update artefacts](https://github.com/yadt/yadtshell/wiki/Artefacts)?
 
-How to [ignore/unginore or start/stop services](https://github.com/yadt/yadtshell/wiki/Services)?
+How to [ignore/unignore or start/stop services](https://github.com/yadt/yadtshell/wiki/Services)?
 
 How to [lock/unlock a host](https://github.com/yadt/yadtshell/wiki/Locking-Hosts)?
 
