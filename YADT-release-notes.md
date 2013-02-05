@@ -1,4 +1,4 @@
-## YADTshell Version 1.5.1 from  05.02.2013
+## YADTshell Version 1.5.2 from  05.02.2013
 
 * better errorhandling for commands start, stop, ignore, unignore, lock, unlock
 * reduced logging output
