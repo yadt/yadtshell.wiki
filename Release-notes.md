@@ -1,4 +1,4 @@
-Version 1.5.4 from 22.02.2013
+## Version 1.5.4 from 22.02.2013
 * you can now use the stdout/stderr output from the yadtshell to filter information and errors. All possible error messages (warning and up) are redirected to the standard error stream, other messages are redirected to the standard output stream.
 * new option : --tracking-id which will add a session ID to every event sent by the yadtshell.
 
