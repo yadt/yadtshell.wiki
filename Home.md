@@ -16,3 +16,5 @@ How to [ignore/unignore or start/stop services](https://github.com/yadt/yadtshel
 How to [lock/unlock a host](https://github.com/yadt/yadtshell/wiki/Locking-Hosts)?
 
 How to [deploy in parallel](https://github.com/yadt/yadtshell/wiki/Wave-deployment-with-parallel-actions)?
+
+How to [configure your hosts](https://githum.com/yadt/yadtshell/wiki/Host-Configuration)?
