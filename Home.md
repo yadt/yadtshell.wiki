@@ -17,4 +17,4 @@ How to [lock/unlock a host](https://github.com/yadt/yadtshell/wiki/Locking-Hosts
 
 How to [deploy in parallel](https://github.com/yadt/yadtshell/wiki/Wave-deployment-with-parallel-actions)?
 
-How to [configure your hosts](https://githum.com/yadt/yadtshell/wiki/Host-Configuration)?
+How to [configure your hosts](https://github.com/yadt/yadtshell/wiki/Host-Configuration)?
