@@ -36,24 +36,33 @@ and tomcat itself will run behind a httpd webserver so that it can bind to port 
 We'll have the following packages installed at least :
 
 * A tomcat package, which should bring a snippet with
-```
+```yaml
 services:
     tomcat:
 ```
 * An httpd package, which should bring a snippet with
-```
+```yaml
 services:
     httpd:
 ```
 * A tomcat-with-httpd package, which should require both the tomcat and the httpd package, install some config to connect them and bring a snippet with
-```
+```yaml
 services:
     httpd:
         needs_services: [tomcat]
 ```
 * A my-webapp package with the actual webapp. This package only needs to require tomcat-with-httpd and will probably bring some additional config for httpd and/or tomcat. It can also modify the existing service definition, e.g. to declare which is the front service:
-```
+```yaml
 services:
     httpd:
         is_frontservice: true
+```
+
+The merged result would look like this:
+```yaml
+services:
+    httpd:
+        is_frontservice: true
+        needs_services: [tomcat]
+    tomcat:
 ```
