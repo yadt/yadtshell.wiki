@@ -51,4 +51,9 @@ services:
     httpd:
         needs_services: [tomcat]
 ```
-* A my-webapp package with the actual webapp. This package only needs to require tomcat-with-httpd.
+* A my-webapp package with the actual webapp. This package only needs to require tomcat-with-httpd and will probably bring some additional config for httpd and/or tomcat. It can also modify the existing service definition, e.g. to declare which is the front service:
+```
+services:
+    httpd:
+        is_frontservice: true
+```
