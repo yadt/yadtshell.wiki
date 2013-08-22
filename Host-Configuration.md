@@ -1,0 +1,33 @@
+## Motivation
+
+* Separation of concerns
+  1. Service Packages bring their own minimal viable configuration
+  2. Application Packages bring their additional dependencies (if needed)
+  3. Host Configuration brings fine-tuning (if needed)
+
+* Reduce host-specific configuration, or: "Dont repeat yourself (or your configuration)"
+
+## Modularized Configuration Snippets
+
+All `*.yaml` files in `/etc/yadt.conf.d/` get merged
+
+## Structure of Host Configuration
+
+* dictionary of dictionaries, aka map of maps
+```yaml
+services:
+    fooservice:
+    ...
+settings:
+    foo: bar
+```
+
+## Rules for Merging Snippets
+
+1. Dictionaries get merged (recursivly).
+
+2. Lists gets concatenated.
+
+3. Scalars get overwritten (order of files matters here).
+
+## Example
