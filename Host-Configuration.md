@@ -45,7 +45,7 @@ services:
 services:
     httpd:
 ```
-* A tomcat-with-httpd package, which should bring a snippet with
+* A tomcat-with-httpd package, which should require both the tomcat and the httpd package, install some config to connect them and bring a snippet with
 ```
 services:
     httpd:
