@@ -31,3 +31,24 @@ settings:
 3. Scalars get overwritten (order of files matters here).
 
 ## Example
+Let's configure a host with a spring webapp. We want the webapp to run in the tomcat container, 
+and tomcat itself will run behind a httpd webserver so that it can bind to port 80.
+We'll have the following packages installed at least :
+
+* A tomcat package, which should bring a snippet with
+```
+services:
+    tomcat:
+```
+* An httpd package, which should bring a snippet with
+```
+services:
+    httpd:
+```
+* A tomcat-with-httpd package, which should bring a snippet with
+```
+services:
+    httpd:
+        needs_services: [tomcat]
+```
+* A my-webapp package with the actual webapp. This package only needs to require tomcat-with-httpd.
