@@ -1,3 +1,7 @@
+# This page is deprecated
+Please find the new release notes [here](https://github.com/yadt/yadtshell/releases)
+
+
 ## Version 1.5.5 from 30.04.2013
 * Using a component URI that does not resolve to anything is now an error instead of a NO-OP.
 * Fixed a bug where a parallel plan with intertwined dependencies could lead to some actions not being executed.
