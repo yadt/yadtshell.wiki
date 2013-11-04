@@ -59,7 +59,7 @@ The following configuration snippet needs to be delivered to `/etc/yadt.conf.d/`
 ```yaml
 {
     'settings':{
-        'SSH_POLL_MAX_SECONDS': 120
+        'ssh_poll_max_seconds': 120
     }
 }
 ```
