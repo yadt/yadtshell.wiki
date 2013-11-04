@@ -10,7 +10,7 @@ A modularized configuration is not required to reboot machines, however it is re
 
 ## Reboot situation
 
-A machine is eligible for a reboot when either of those conditions is true:
+A machine is eligible for a reboot when either of those conditions are true:
 
 * There is a pending update, which has been configured to reboot the machine when it occurs (see below)
 * The machine is running an outdated kernel (ex. `uname -r` yields kernel-6 but kernel-8 is installed).
