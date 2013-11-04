@@ -17,7 +17,10 @@ A machine is eligible for a reboot when either of those conditions is true:
  
 
 The machine will be rebooted during the update phase when all services are down.
+
+
 __Consequences__:
+
 
  * Rebooting is done with the `update` command
  * A machine with no pending updates will be rebooted nonetheless if it runs an outdated kernel
