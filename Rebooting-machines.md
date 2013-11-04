@@ -22,8 +22,9 @@ The machine will be rebooted during the update phase when all services are down.
 __Consequences__:
 
 
- * Rebooting is done with the `update` command
+ * Updating and rebooting is done with the `update --reboot` command
  * A machine with no pending updates will be rebooted nonetheless if it runs an outdated kernel
+ * Since it is essentially an augmented update, passing host URIs will result in only those hosts being eligible for a reboot (e.G. `update --reboot host://foobar` can _only_ reboot `foobar`)
  
 
 ## Configuration
