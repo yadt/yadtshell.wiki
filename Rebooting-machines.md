@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 
 In order to reboot machines they must be running the yadt-minion. As a consequence, it is not possible to automatically reboot RHEL 5 machines.
 
@@ -8,7 +8,7 @@ A modularized configuration is not required to reboot machines, however it is re
  * to configure how long YADT should wait for a machine to come back up
 
 
-# Reboot situation
+## Reboot situation
 
 A machine is eligible for a reboot when either of those conditions is true:
 
@@ -23,9 +23,9 @@ __Consequences__:
  * A machine with no pending updates will be rebooted nonetheless if it runs an outdated kernel
  
 
-# Configuration
+## Configuration
 
-## Configuring an artefact to reboot after an update
+### Configuring an artefact to reboot after an update
 	
 This is a client-side setting and thus requires modularized configuration.
 The following configuration snippet needs to be delivered to /etc/yadt.conf.d/ :
@@ -42,7 +42,7 @@ Where
 
 `my-package-that-needs-rebooting` is obviously the name of the package that should lead to a reboot when it is updated.
 
-## Configuring the SSH poll timeout
+### Configuring the SSH poll timeout
 	
 This is a client-side setting and thus requires modularized configuration
 The amount of time that YADT is willing to wait for a machine to reboot is configured on a per-client basis.
