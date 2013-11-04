@@ -4,8 +4,8 @@ In order to reboot machines they must be running the yadt-minion. As a consequen
 
 A modularized configuration is not required to reboot machines, however it is required:
 
- * to configure which artefacts lead to a reboot
- * to configure how long YADT should wait for a machine to come back up
+ * if you'd like to configure which artefacts lead to a reboot
+ * if you'd like to configure how long YADT should wait for a machine to come back up
 
 
 ## Reboot situation
