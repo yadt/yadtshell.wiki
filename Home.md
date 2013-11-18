@@ -5,6 +5,8 @@ What are [YADT components](https://github.com/yadt/yadtshell/wiki/Component)?
 
 What is a [YADT target](https://github.com/yadt/yadtshell/wiki/Target)?
 
+How to [configure the yadtshell](https://github.com/yadt/yadtshell/wiki/Configure-the-yadtshell)?
+
 How to [execute YADT commands](https://github.com/yadt/yadtshell/wiki/Executing-YADT-commands)?
 
 How to [retrieve status information from your target](https://github.com/yadt/yadtshell/wiki/Status-Information)?
