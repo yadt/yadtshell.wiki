@@ -1,5 +1,4 @@
-The parallel option ```-p``` is available for all commands acting on multiple components 
-(e.g. start/stop/update/lock/...):
+The parallel option ```-p``` is available for all commands (e.g. start/stop/update/lock/...) acting on multiple components:
 
 * ```-p <p-spec>``` parallel execution according to p-spec
 
