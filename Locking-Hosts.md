@@ -19,7 +19,7 @@ lock -m "(michael) I had to hijack all locks." --force host://*
 when using the -m "message" option, the message should reflect the reason why you are doing what you are doing and include your name as well:
 ```bash
 lock -m "Need this host. (michael)" host://hostname31
-
+```
 To release a lock use:
 ```bash
 unlock <host_uri> [<host_uri> ...]
