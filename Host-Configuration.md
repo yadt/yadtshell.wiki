@@ -76,4 +76,4 @@ services:
         needs_services: services: ["service://webserver/tomcat"]
 ```
 
-Please bear in mind that the remote service will be [readonly](https://github.com/yadt/yadtshell/wiki/Metatargets,-Dependencies-and-Readonly-Services) unless the configuration for that host is also available in the target file or by inclusion via [metatargets][(https://github.com/yadt/yadtshell/wiki/Metatargets,-Dependencies-and-Readonly-Services).
+Please bear in mind that the remote service will be [readonly](https://github.com/yadt/yadtshell/wiki/Metatargets,-Dependencies-and-Readonly-Services) unless the configuration for that host is also available in the target file or by inclusion via [metatargets](https://github.com/yadt/yadtshell/wiki/Metatargets,-Dependencies-and-Readonly-Services).
