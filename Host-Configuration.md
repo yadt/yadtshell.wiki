@@ -66,3 +66,14 @@ services:
         needs_services: [tomcat]
     tomcat:
 ```
+
+* Alternatively, the tomcat service might be located on a different machine. In this case, you can use the following syntax to specify a _remote service_:
+
+```yaml
+services:
+    httpd:
+        is_frontservice: true
+        needs_services: services: ["service://webserver/tomcat"]
+```
+
+Please bear in mind that the remote service will be (readonly)[https://github.com/yadt/yadtshell/wiki/Metatargets,-Dependencies-and-Readonly-Services] unlessthe configuration for that host is also available in the target file or by inclusion via metatargets.
