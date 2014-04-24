@@ -49,7 +49,7 @@ hosts:
     application.example.com
 ```
 
-You can then use the metatargets feature to include both targets from the target file in `all`:
+You can then use the metatargets feature to include both targets from the target file in the `all/target`:
 
 ```yaml
 includes:
