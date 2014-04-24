@@ -11,6 +11,8 @@ How to [execute YADT commands](https://github.com/yadt/yadtshell/wiki/Executing-
 
 How to [retrieve status information from your target](https://github.com/yadt/yadtshell/wiki/Status-Information)?
 
+How to [aggregate targets and reference remote services as read-only](https://github.com/yadt/yadtshell/wiki/Metatargets,-Dependencies-and-Readonly-Services)
+
 How to [update artefacts](https://github.com/yadt/yadtshell/wiki/Artefacts)?
 
 How to [ignore/unignore or start/stop services](https://github.com/yadt/yadtshell/wiki/Services)?
