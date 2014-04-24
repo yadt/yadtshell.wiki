@@ -40,7 +40,7 @@ services:
         needs_services: ["service://application.example.com/tomcat"]
 ```
 
-In this case the tomcat service is located on the remote machine `application` and since the target file contains only the host `frontend` the `tomcat` target is now readonly.
+In this case the tomcat service is located on the remote machine `application` and since the target file contains only the host `frontend` the `tomcat` service is now readonly.
 
 Next, let's have a look at the `application` target file, that contains the missing host:
 
