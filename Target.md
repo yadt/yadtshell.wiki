@@ -4,9 +4,6 @@ a *target* is a set of hosts which belong together.
 
 YADT uses a yaml-file named *target* in the current working directory to define a YADT target.
 ```
-name: spameggs
-log-dir: logs
-
 hosts:
   - hostname1.spam.eggs
   - hostname2.spam.eggs
@@ -15,9 +12,6 @@ This file defines the target *spameggs* as a set of the hosts hostname1.spam.egg
 
 Alternatively you could use the shorthand:
 ```
-name: spameggs
-log-dir: logs
-
 hosts:
   - hostname[1..2].spam.eggs
 ```
