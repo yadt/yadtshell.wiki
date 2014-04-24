@@ -12,7 +12,24 @@ Readonly services are special, because they can not be controlled -- in the sens
 
 ## Example
 
-Consider the following example, where a service dependency is specified using a remote service:
+Consider the following directory structure:
+
+```
+.
+├── application
+│   └── target
+└── frontend
+    └── target
+```
+
+The file `frontend/target` initially looks like:
+
+```yaml
+hosts:
+    frontend.example.com
+```
+
+And the `frontend` machine contains the following configuration:
 
 ```yaml
 services:
@@ -21,12 +38,8 @@ services:
         needs_services: ["service://application.example.com/tomcat"]
 ```
 
-In this case the tomcat service is located on the remote machine. If the target only contains the host with the above configuration, the tomcat service will become readonly:
+In this case the tomcat service is located on the remote machine `application` and since the target file contains only the host `frontend` the `tomcat` target is now readonly.
 
-```yaml
-hosts:
-    frontend.example.com
-```
 
 Now let's assume the tomcat service is configured and there is an additional target file which includes this host:
 
