@@ -16,8 +16,10 @@ Consider the following directory structure:
 
 ```
 .
+├── all
+│   └── target
 ├── application
-│   └── target
+│   └── target
 └── frontend
     └── target
 ```
@@ -40,21 +42,19 @@ services:
 
 In this case the tomcat service is located on the remote machine `application` and since the target file contains only the host `frontend` the `tomcat` target is now readonly.
 
-
-Now let's assume the tomcat service is configured and there is an additional target file which includes this host:
+Next, let's have a look at the `application` target file, that contains the missing host:
 
 ```yaml
 hosts:
     application.example.com
 ```
 
-You can then use the metatargets feature to include this target:
+You can then use the metatargets feature to include both targets from the target file in `all`:
 
 ```yaml
-hosts:
-    fronted.example.com
 includes:
-    application
+- application
+- frontend
 ```
 
-In this case, the tomcat service will not be readonly.
+In this case, the tomcat service will not be readonly, since the target includes both the `frontend` and the `application` and so also the `tomcat` service that the `httpd` service depends on.
