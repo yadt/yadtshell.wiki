@@ -57,4 +57,4 @@ includes:
 - frontend
 ```
 
-In this case, the tomcat service will not be readonly, since the target includes both the `frontend` and the `application` and so also the `tomcat` service that the `httpd` service depends on.
+In this case, the `tomcat` service will not be readonly, since the target includes both the `frontend` and the `application` and so also the `tomcat` service that the `httpd` service depends on.
