@@ -18,43 +18,43 @@ Consider the following directory structure:
 .
 ├── all
 │   └── target
-├── application
+├── appserver
 │   └── target
-└── frontend
+└── webserver
     └── target
 ```
 
-The file `frontend/target` initially looks like:
+The file `webserver/target` initially looks like:
 
 ```yaml
 hosts:
-    frontend.example.com
+    webserver.example.com
 ```
 
-And the `frontend` machine contains the following configuration:
+And the `webserver` machine contains the following configuration:
 
 ```yaml
 services:
     httpd:
         is_frontservice: true
-        needs_services: ["service://application.example.com/tomcat"]
+        needs_services: ["service://appserver.example.com/tomcat"]
 ```
 
-In this case the tomcat service is located on the remote machine `application` and since the target file contains only the host `frontend` the `tomcat` service is now readonly.
+In this case the tomcat service is located on the remote machine `appserver` and since the target file contains only the host `webserver` the `tomcat` service is now readonly.
 
-Next, let's have a look at the `application` target file, that contains the missing host:
+Next, let's have a look at the `appserver` target file, that contains the missing host:
 
 ```yaml
 hosts:
-    application.example.com
+    appserver.example.com
 ```
 
 You can then use the metatargets feature to include both targets from the target file in the `all/target`:
 
 ```yaml
 includes:
-- application
-- frontend
+- webserver
+- appserver
 ```
 
-In this case, the `tomcat` service will not be readonly, since the target includes both the `frontend` and the `application` and so also the `tomcat` service that the `httpd` service depends on.
+In this case, the `tomcat` service will **not** be readonly, since the target includes both the `webserver` and the `appserver` and so also the `tomcat` service that the `httpd` service depends on.
