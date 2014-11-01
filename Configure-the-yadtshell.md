@@ -9,3 +9,6 @@ Relevant file: `/etc/yadtshell/loggingconf.py`
 
 #### Note
 The package providing this configuration must also rpm-provide the capability `yadtshell-config`.
+
+### Configuring the broadcast-client (for use with a yadtbroadcast-server and yadtreceiver)
+TODO @mriehl (ETA: 03.11.2014)
