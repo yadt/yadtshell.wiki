@@ -17,6 +17,8 @@ How to [update artefacts](https://github.com/yadt/yadtshell/wiki/Artefacts)?
 
 How to [ignore/unignore or start/stop services](https://github.com/yadt/yadtshell/wiki/Services)?
 
+How to [ignore/unignore hosts](https://github.com/yadt/yadtshell/wiki/Ignoring-Hosts)?
+
 How to [lock/unlock a host](https://github.com/yadt/yadtshell/wiki/Locking-Hosts)?
 
 How to [restart services](https://github.com/yadt/yadtshell/wiki/Command-Restart) (handle with care)?
